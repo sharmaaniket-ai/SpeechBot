@@ -6,5 +6,4 @@ langchain_groq
 python-dotenv
 pyttsx3
 SpeechRecognition
-pyAudio
 python_dotenv
